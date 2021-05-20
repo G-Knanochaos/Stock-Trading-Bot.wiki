@@ -1,0 +1,1 @@
+This bot was formulated and programmed by Gavin-kai Vida. May 20th, 2021
