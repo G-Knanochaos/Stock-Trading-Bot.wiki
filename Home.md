@@ -1,5 +1,7 @@
 # What is the Stock Bot?
 The bot's purpose is to earn money automatically through stocks, with little to no input from the user. 
+
+One of the main parts of this program is the Support and Resistance detector. Check it out [here](https://replit.com/@GKnanochaos/Support-And-Resistance)
 ## How does it work?
 There are main steps the bot uses during the process of trading:
 ### 1. Finding stocks in a channel pattern 
