@@ -16,7 +16,7 @@ There are main steps the bot uses during the process of trading:
 * rDis is the distance from the current price to the resistance level **(percent, negative)**. sDis is the distance from the current price to the support level **(percent, positive)**. The potential profit is also fed into the algorithm indirectly through the calculation of rDis and sDis
 * It is specifically designed so that the farther the current price is from the center of the channel, the greater the rating exponentially. 
 * **Ratings can be negative or positive.** A positive rating indicates a strong buying recommendation. A negative rating indicates a strong selling recommendation
-* At the end of this entire process, a list of stock dictionaries is returned (
+* At the end of this entire process, a list of stock dictionaries is returned ([more info here](https://github.com/SirCraftinator/Stock-Trading-Bot/wiki/Data-Structures#individual-stock-info-structure-indexing))
 
 
 ### 3. Organizing stocks and data
