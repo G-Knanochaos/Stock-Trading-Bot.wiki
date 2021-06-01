@@ -13,12 +13,13 @@ There are main steps the bot uses during the process of trading:
 * The program cycles through the stocks and determines support and resistance
 * Calculated using a heavily modified version of [gianlucamalato's support and resistance detector](https://github.com/gianlucamalato/machinelearning/blob/master/Support_and_resistance.ipynb)
 * It calculates a rating for the stock using this algorithm
-> rating = ((mid) * potProfit) * 100
-* mid is the average of rDis and sDis. rDis is the distance from the current price to the resistance level **(percent, negative)**. sDis is the distance from the current price to the support level **(percent, positive)**. potProfit is the distance between the resistance and support levels, otherwise known as potential profit **(percent, positive)**
+> rating = (rDis+sDis) * 100
+* rDis is the distance from the current price to the resistance level **(percent, negative)**. sDis is the distance from the current price to the support level **(percent, positive)**. The potential profit is also fed into the algorithm indirectly through the calculation of rDis and sDis
+* It is specifically designed so that the farther the current price is from the center of the channel, the greater the rating exponentially. 
 
 ***
 
-3. **Combining support and resistance and potential profit to calculate the rating of each stock** (positive-rating: buy; negative-rating: short-sell; rating variable type: numpy64)
+6.
 4. **Sorting stocks in a ranked list** (sorted by absolute value of ratings)
 5. **Storing ranked list in a JSON file for future reference**
 
