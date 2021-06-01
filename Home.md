@@ -24,7 +24,7 @@ There are main steps the bot uses during the process of trading:
 * Storing ranked list in a JSON file for human reference and easily readability and organization
 
 ### 4. Buying and Selling stocks
-*
+* (wiki to be continued)
 
 ***
 
