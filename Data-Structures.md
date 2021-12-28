@@ -4,8 +4,8 @@ The stocks are split into two lists after being analyzed. Most stocks are reject
 ### What is the STCT test?
 The strength trend contradiction test is a test to see whether or not a stock has bounced off support or resistance. If it has bounced off, it will be bought. 
 
-## Stock List (Stocks):
-List of stocks calculated by the stockCalc() function.
+## Stock List 1 (stock.json):
+List of stocks calculated by the stockCalc() function that did not pass the STCT test
 ### Individual stock info structure (indexing):
 Each stock is a nested list; each index represents a different aspect of the stock:
 * [0] Ticker (str)
