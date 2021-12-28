@@ -7,7 +7,7 @@ There are main steps the bot uses during the process of trading:
 ### 1. Finding stocks in a channel pattern 
 * Stocks in a channel pattern are all scraped from the finviz stock screener. 
 * Stocks are scraped off finviz stock screener using [un-official finviz API](https://github.com/mariostoev/finviz)
-* The tickers of the top stocks in each pattern are returned and filed into a list **(Stocks)**
+* The tickers are returned and filed into a list **(Stocks)**
 
 
 
